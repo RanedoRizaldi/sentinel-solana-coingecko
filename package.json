@@ -1,0 +1,27 @@
+{
+  "name": "sentinel-solana",
+  "version": "0.1.0",
+  "description": "Auditable long-tail token scout on Solana: screens new pools with CoinGecko data, logs every decision onchain BEFORE acting, and proves the order in a public dashboard. Built for the CoinGecko x Superteam Long Tail hackathon (AI Agents track).",
+  "type": "commonjs",
+  "private": true,
+  "scripts": {
+    "smoke:coingecko": "node scripts/smoke-coingecko.js",
+    "smoke:solana": "node scripts/smoke-solana.js",
+    "test:analyst": "node scripts/test-analyst-endpoints.js",
+    "test:scorer": "node scripts/test-scorer.js",
+    "test:strategy": "node scripts/test-strategy.js",
+    "test:tick": "node scripts/test-agent-tick.js",
+    "tick": "node src/agent/index.js",
+    "test:executor": "node scripts/test-executor.js",
+    "dashboard": "node scripts/dashboard.js",
+    "dashboard:export": "node scripts/dashboard.js --export",
+    "test:env": "node scripts/test-env.js",
+    "test:dedupe": "node scripts/test-dedupe.js",
+    "tick:loop": "node src/agent/index.js --loop",
+    "test:loop": "node scripts/test-loop.js",
+    "test:dashboard": "node scripts/test-dashboard.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0"
+  }
+}

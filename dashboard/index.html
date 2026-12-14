@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Sentinel Solana — onchain proof dashboard</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;background:#0b0f14;color:#e6edf3}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #30363d;padding:.5rem;text-align:left}
+a{color:#58a6ff}.proven{color:#3fb950;font-weight:700}.VIOLATED{color:#f85149;font-weight:700}
+.pre-executor{color:#d29922}small{color:#8b949e}</style></head><body>
+<h1>Sentinel Solana — proof dashboard</h1>
+<p>Every decision is logged to Solana devnet <b>before</b> the agent acts.
+This page is replayed from RPC for wallet <code>GuHwnSk3LofoaASMjGW9Hi7vE1apAd1a87zq13mnMCaD</code> —
+it does not trust the agent's local files.</p>
+<p><b>21/28</b> decisions have a paired action tx with
+slot strictly after the decision slot (<span class="proven">proven</span>).
+Decisions before the Day-4 executor are marked pre-executor.</p>
+<table><thead><tr><th>seq</th><th>symbol</th><th>score</th><th>verdict</th>
+<th>decision tx</th><th>action</th><th>action tx</th><th>log-first order</th></tr></thead>
+<tbody><tr>
+      <td>1</td>
+      <td>RIDE</td>
+      <td>7</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/5ozirb8PgLarZeZGNra9uFThivNAkpq8qHyiawVmeWaDrTo59YGJ9AxNwkihpV9YdkEoTLqJ1dtXUDSBjX1x7Dij?cluster=devnet">slot 531097863</a></td>
+      <td>—</td>
+      <td>—</td>
+      <td class="pre-executor">pre-executor</td>
+    </tr>
+<tr>
+      <td>2</td>
+      <td>Q</td>
+      <td>11</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/35D75EnhujyLXyQdChhrFWUAmhZ1xsiSURLqgtKy6mtgKMm6H8J92uf3CAs8viaifLyKrbg6QrphseoPapi2b9oz?cluster=devnet">slot 531097878</a></td>
+      <td>—</td>
+      <td>—</td>
+      <td class="pre-executor">pre-executor</td>
+    </tr>
+<tr>
+      <td>3</td>
+      <td>BULL</td>
+      <td>32</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/445XfSuRHxiWwZuf4XqibZNRyojtUcU6F8sCWZsG2zz1CPG5w7tUYJU7oECzbXsyuWVTBkzv3XhCorx5mqnfMKyj?cluster=devnet">slot 531098000</a></td>
+      <td>—</td>
+      <td>—</td>
+      <td class="pre-executor">pre-executor</td>
+    </tr>
+<tr>
+      <td>4</td>
+      <td>fg</td>
+      <td>17</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/5ZYWBjesmb82MKEG7sy9YyjUBng79So7aqBMcL9MmsKUB1pMEjSPQiii8JKCo3h6yTT7KnDCHF3yLtf8k92xECNT?cluster=devnet">slot 531098016</a></td>
+      <td>—</td>
+      <td>—</td>
+      <td class="pre-executor">pre-executor</td>
+    </tr>
+<tr>
+      <td>5</td>
+      <td>DOWNYAHU</td>
+      <td>36</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/3SLBrkUQrwApPxfUoyHNfxkYN98kqihHp3ySMAv2vG9Q4ZfasLQLWiJDHUB6d7kZ5UpdYLUEJGiTddTRkcMnEXvs?cluster=devnet">slot 531457981</a></td>
+      <td>—</td>
+      <td>—</td>
+      <td class="pre-executor">pre-executor</td>
+    </tr>
+<tr>
+      <td>6</td>
+      <td>CAPY</td>
+      <td>17</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/DPfxmDrjZurd8PUgGNnjCdBM2pukBeskQ6QgzPuoLPxRdYVErqsaK2DWxJV46GhaafqibFuTTZDokwA6v71Q6An?cluster=devnet">slot 531457998</a></td>
+      <td>—</td>
+      <td>—</td>
+      <td class="pre-executor">pre-executor</td>
+    </tr>
+<tr>
+      <td>7</td>
+      <td>2027</td>
+      <td>35</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/2NAFrwiAuTpLCGvmiqdbe9VacRJhDipqyK2KAXNZptNuyyEQo6S87yw4e166ozcnd3NZ3VoepV7Rc62uvuSyBoVC?cluster=devnet">slot 531458014</a></td>
+      <td>—</td>
+      <td>—</td>
+      <td class="pre-executor">pre-executor</td>
+    </tr>
+<tr>
+      <td>8</td>
+      <td>LOWBATT</td>
+      <td>25</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/21o6HCAwjkpahkkgGLD6d1gtg1NEaKTcTdccrWzFUUwVB5AHH5H18FpHuVVvxiRsoxzzMZSCXxS8MTMFi6Df2q7Y?cluster=devnet">slot 531817740</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/4f6K4izKHtu4qyX24MMTjn5z7VYGqB5ygNUU6LFjpK8x4pjGCe8QQ7UULmcnAwg6cVTsfSyfDaYLsCoJJjD2Sg1L?cluster=devnet">slot 531817759</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>9</td>
+      <td>$payday</td>
+      <td>2</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/23xMQyJjmoymjkzkPvXWwiHZhx58NG7A6DkobD1Kv4gmxd5gv1j2QtY3JwrJ4oQZ2P9ve7rUz7JsYvwXVYk6Tepq?cluster=devnet">slot 531817768</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/39rPWgVnscV4JXYynFsw91cKaqEMaTwKWRAZo8hbJj81e8zib6jsSqTDTcnwfxsyCceXhyd5gTEB3yuoAz6NnaYk?cluster=devnet">slot 531817784</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>10</td>
+      <td>WOLF</td>
+      <td>6</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/4V5q9tNUzNLnFzmokRcyfJqLso1xu1HkkPStGRw2zGsY9GYa1AzDgsRyoBxVmfmgNfZkpbSPZVsQ7mEmdTMXTA93?cluster=devnet">slot 531817796</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/2RGhFTZvXWDmaYtp7LNJcWoYEjytGgvpNQoqWZg3ayPPJfUivHM1xxaYiXc8hFyp72m7fjEHoPnnih9RQs7E7kGV?cluster=devnet">slot 531817812</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>11</td>
+      <td>Satan-Cat</td>
+      <td>47</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/5QD5iMkpxM66KoBcp5bfzEi9mvSdQWhEYmMhVxdaC9fpcNmpQrgyyCfiVjyXxZyQqbUAAFWqiAxSbryQbiJ3jyCQ?cluster=devnet">slot 531817913</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/46oeFeJxber6hzbLh4djsYmLwmKZVZtsgF3JxWVUUCCrni8K7sEXKVD319LFTruM9gnpzpfQ7n1zfwZw726RV8Hr?cluster=devnet">slot 531817931</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>12</td>
+      <td>401JK</td>
+      <td>31</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/4758FHYywSjT6HDeHCVDE4pyEkbvZsKTYQtxwFteDk6QJtbXzaQMCfFJq6pgrT1yZvwgwDJQiYkUg9m1m4MSBXZt?cluster=devnet">slot 531817940</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/Az3usJMmnFR6UunCh9JBmZgG5P7ByEKLYZMjJMqfaNjRXFxopuJoGfZKSH9Qn56enyfE8w7CPWeLX4yFWxpg31N?cluster=devnet">slot 531817956</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>13</td>
+      <td>Gepe</td>
+      <td>21</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/4QzuH7wVjQMJ2w6t7qb9Wehg7ioNr6Xj7ZATZqbwn8QFofEo9mmaQBTksTWaezw5rLmWZqkUQS4DC1dJrJeNaybY?cluster=devnet">slot 531817966</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/9egFjRj4nzjw4vsXSL4btxJNK8PKKqrKVb4YUCApsFdXPF4CXp3aQ1rDnCFiW3jVEHbJoE4Jw9e2pHFn8jZNQXz?cluster=devnet">slot 531817983</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>14</td>
+      <td>STELLAR</td>
+      <td>100</td>
+      <td>WATCH</td>
+      <td><a href="https://explorer.solana.com/tx/2LwXkzpbEJpoPr3CAJ6scQeF1Hbk6ZTtcDtB46iuVeMmdCvhRw5Km8DVAgGLAFX9Y2eG4uvjiq2GHGwVLPAAoFWW?cluster=devnet">slot 531818127</a></td>
+      <td>paper_allocation</td>
+      <td><a href="https://explorer.solana.com/tx/2SohAx7Dr6r9gVPexdnT4r5FDf2je5HkrjJj3mc9sQV5DPTAACuq7mfrk2nKTHcbp9h8Sr2QUwHEeLjQM9PTz5F4?cluster=devnet">slot 531818144</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>15</td>
+      <td>DOF</td>
+      <td>100</td>
+      <td>WATCH</td>
+      <td><a href="https://explorer.solana.com/tx/3bez68ZdaUyguqcZWvkquhnoY9H4iYghC2KXL2c6vbYQcSZ6pRE4tmD2Tf3pfYqGsMhtw5umjyyG2FfLcjFSur8R?cluster=devnet">slot 531818154</a></td>
+      <td>paper_allocation</td>
+      <td><a href="https://explorer.solana.com/tx/h8YXBctdchpzuWQTnCJxq1U4NYNBxpSoG4TZhpeYytpYERRZesLzJjeM4fdE75rH1nVPtbgbSB8FqVoHesDitha?cluster=devnet">slot 531818172</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>16</td>
+      <td>UOF</td>
+      <td>100</td>
+      <td>WATCH</td>
+      <td><a href="https://explorer.solana.com/tx/639TGUx4oVvgb1q4GjpPqgZDvtbDQDgVRDkwUzb1CXXbuAXYEcANMAEZaPC3mpjfGMn8VeE77FuN8qF63JCMDyyx?cluster=devnet">slot 531818180</a></td>
+      <td>paper_allocation</td>
+      <td><a href="https://explorer.solana.com/tx/4i1JvV1qmtuurdGfLGGx7hQdzLB84GBuyxkzSjpF3btSCqy6ZHLJK35NYtdukN8xDw2tUjMYhoRS4q5azo8h19qc?cluster=devnet">slot 531818196</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>17</td>
+      <td>MOONCAT</td>
+      <td>70</td>
+      <td>WATCH</td>
+      <td><a href="https://explorer.solana.com/tx/4MKR9yF8x16CmumuYkZ3LKQYx7jkh3vUxef6BZDTVEcqDWorRctUYYhDGyAwC8Nqqx6TMgCJbXXPKdgqSkzmQZUx?cluster=devnet">slot 531818379</a></td>
+      <td>paper_allocation</td>
+      <td><a href="https://explorer.solana.com/tx/5c1b6656aRAVdFXUPxs7RyJvXV5eMNbunX2Fqh6HPVnTye4gD9T1CewA4qbW8Za2NqWquAAwfGzE7ZvBmBCjjAYj?cluster=devnet">slot 531818396</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>18</td>
+      <td>MCU</td>
+      <td>69</td>
+      <td>WATCH</td>
+      <td><a href="https://explorer.solana.com/tx/5tuSgsNBTKo97fvecyzqmVPbabBRNE1hzARp3PkoxXj7DHWdoEXykmCjjEpJznFnBsMKFG7TDQ6sGe8VFiiKFdyN?cluster=devnet">slot 531818412</a></td>
+      <td>paper_allocation</td>
+      <td><a href="https://explorer.solana.com/tx/4B7fpewHbmBassuUxJQAo2PKTXAnvV7TJbFds7xLXFtdmQSbHTCz3innG3HVRSS9R3BC9qkfV4xNKEuA9QqeVFCT?cluster=devnet">slot 531818424</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>19</td>
+      <td>MCU</td>
+      <td>69</td>
+      <td>WATCH</td>
+      <td><a href="https://explorer.solana.com/tx/Z3Ekr6JDFxgL3AAySXfNwNji9PypyWuXShr3LWjpKAkW7SX4j1cHXmqDdu8hEdV5DwwWFPjGcoHHKxaREBvWeLp?cluster=devnet">slot 531818447</a></td>
+      <td>paper_allocation</td>
+      <td><a href="https://explorer.solana.com/tx/379SeD91cM7oD2wqNrEjKDdh8B8VUeKheFYFT4WrRCdFT9MA2v7GhNo1hpFa55CGCE6DXjisvKFHwMbABKNQrAJm?cluster=devnet">slot 531818460</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>20</td>
+      <td>USFF</td>
+      <td>90</td>
+      <td>WATCH</td>
+      <td><a href="https://explorer.solana.com/tx/2Y5nP9uETmB21iGUw4hhAcENbqmVissGHHa6EVv9XgbZ2FE3o3PeyqJUYZ5DbYRpANV127W4Jh2GTs5HgvrDyffp?cluster=devnet">slot 532177703</a></td>
+      <td>paper_allocation</td>
+      <td><a href="https://explorer.solana.com/tx/21KuZR5w8VW4KqwauDv2J9bKi77jo2x1fcTZBBtsYYqzdqXQ8TFd9sbT7KNLJALpWq44uFrKnp82PXWM5kJQyiyB?cluster=devnet">slot 532177718</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>21</td>
+      <td>UOF</td>
+      <td>42</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/5B9oe7a8kbhXNg8ZV6dnk2RckVqQj6HMUiW5aPi8Y43x43qabSU8rYR7GZgtbFMkJ7UtkA23ZsPV4BnGGLBsX4dc?cluster=devnet">slot 532177728</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/1usfLh9tyhy77GbkQ5CPUCT3K7LZBLZCLnAjqb3B1AhDMfGQagD49x7FMYCdRUVCwF7VjDZDMp5v9xS59GazWoh?cluster=devnet">slot 532177744</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>22</td>
+      <td>BEAT</td>
+      <td>42</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/2V7LhUGgXBvzqwxpHgwcgxDh7mVKavu366RmKR44mp6ZXL5QJcMYFhkmoTuNmNZd1TkPuLRWSTtYsKEx3eq73TBh?cluster=devnet">slot 532177753</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/2ABSwyFFptdSzU628ECtcSo3YC5oryJtRAhYk1Y75rUnmQPhkNUyq9Db5BRngTEGfbX1pZStMrn3ZHiNhyQxAsWo?cluster=devnet">slot 532177769</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>23</td>
+      <td>USFF</td>
+      <td>90</td>
+      <td>WATCH</td>
+      <td><a href="https://explorer.solana.com/tx/wc35yaGpkM5eEG7G5Ksn8G9t8m7yoGpaMNtGBNuJHBZPwyU2zJwjhJRtnbmut5CXenvcYufNSPUMmF3X2WkmNYd?cluster=devnet">slot 532178059</a></td>
+      <td>paper_allocation</td>
+      <td><a href="https://explorer.solana.com/tx/56mELengRmw2RFoTaPjGvLfVR5tpaBx1FGGw5oWkLJq7TE8nW64FrhezqWVh7nKABtQD55qDTRcJjceTLu4kXLCd?cluster=devnet">slot 532178076</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>24</td>
+      <td>BEAT</td>
+      <td>40</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/5uXcjcYgcyQCsYMnehHduPbVYYpVu9strepHUhDxMww2ujFkmUofRREA8ZareK1aCQQ8rjDdsNFB3ZCyDA5Ciu4n?cluster=devnet">slot 532178197</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/5GabHDkuigpGuTy7hCZVuh2do3aphf27EdM7iwCwYUQKPUbh5BWYDfN8auBEJAg3Yw9MBNoahaffnRyxRkkufGAF?cluster=devnet">slot 532178214</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>25</td>
+      <td>BEAT</td>
+      <td>78</td>
+      <td>WATCH</td>
+      <td><a href="https://explorer.solana.com/tx/5W9LCR6uDpCr6BMGT5b7Yag71vSs6PsEW9zUebovKdbhvzCmvB8ehQtsNHcn6frpezCRJHUokWP3DUt6xEEPWoNE?cluster=devnet">slot 532178224</a></td>
+      <td>paper_allocation</td>
+      <td><a href="https://explorer.solana.com/tx/29MkiLSjWaDfRESdNjytt2VzGg1vqCvBnwqH1PFjjEy3WWWJpPC2yKb19BpxHK4vDpsz1Jenao3QFEU8G6dVz48T?cluster=devnet">slot 532178240</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>26</td>
+      <td>OKDT</td>
+      <td>46</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/ajqBS8WRhVDkBumZxyaUxDx4KKjy6A2EhwbgngTKAMFDD1SmS6aQ8bTM4Schgrk3j1nmvugAzh43yEt3PNNzfNN?cluster=devnet">slot 532537932</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/LRGrVwwt7CmTU2occTB4Ek6QHumADFiHWPpdoh1etGkxXbaqC8SkgQfZ5AUWvw9WQtxfGdY3k4dxfpBwVrxZCLW?cluster=devnet">slot 532537949</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>27</td>
+      <td>NBR</td>
+      <td>41</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/HehdXJapTfnfu4SgmEhS1SzyihRj6dnzqtpgZJ5pqxHRFzsWmSKxajkm3MqHFiKxXaizpF1bHM7NCPpAck4TVHH?cluster=devnet">slot 532537989</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/5U5378q3KAzonk9iGRgjczvrhEfnCrBKJ2XPDkNeUwHz9xJ5MztcFDiLaqbKSaYzbtAjscm3CmK2WP1e3esLu3ug?cluster=devnet">slot 532538004</a></td>
+      <td class="proven">proven</td>
+    </tr>
+<tr>
+      <td>28</td>
+      <td>XMRᅠ</td>
+      <td>54</td>
+      <td>SKIP</td>
+      <td><a href="https://explorer.solana.com/tx/UsShXVfKRsUJrvF7NC1JjRJxWekfS4v2PoqmZ5N6p25qmDHjvWJXHeQ4Zr1pXtjn4FbJJWJ4MvihQaYe3pM3rn9?cluster=devnet">slot 532897343</a></td>
+      <td>no_trade</td>
+      <td><a href="https://explorer.solana.com/tx/3Xf638GDzxJf26tdWbAdVmR6tV5HFUyjnFZrCdqBwHs6eeM6cLpXEbwpBLovhUL8mP2kmqk1MkHwEyDVdZLw3p9C?cluster=devnet">slot 532897359</a></td>
+      <td class="proven">proven</td>
+    </tr></tbody></table>
+<p><small>Generated 2026-12-14T06:49:57.436Z · Market data: CoinGecko API · Chain: Solana devnet</small></p>
+</body></html>
